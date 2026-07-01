@@ -1,0 +1,15 @@
+[book]
+title = "BerryLantie Documentation"
+authors = ["Archana Berry"]
+language = "id"
+multilingual = false
+src = "."
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+smart-punctuation = true

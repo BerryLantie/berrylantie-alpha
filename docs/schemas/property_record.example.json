@@ -1,0 +1,27 @@
+{
+  "id": "parcel_000104",
+  "schema_version": 1,
+  "revision": 1,
+  "owner": {
+    "type": "player",
+    "id": "player_uuid"
+  },
+  "geometry": {
+    "boxes": [
+      {
+        "min": [
+          100,
+          0,
+          200
+        ],
+        "max": [
+          160,
+          50,
+          260
+        ]
+      }
+    ]
+  },
+  "acl_version": 1,
+  "state": "active"
+}

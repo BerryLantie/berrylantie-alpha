@@ -1,0 +1,337 @@
+# -----------------------------------------------------------------------------
+
+# BerryLantie
+
+# Example configuration
+
+#
+
+# Copy this file to:
+
+# minetest.conf
+
+#
+
+# Uncomment options by removing '#'
+
+# -----------------------------------------------------------------------------
+
+###############################################################################
+
+# Gameplay
+
+###############################################################################
+
+#berry_game_mode = hearth
+#berry_creative_mode = false
+#berry_enable_damage = true
+#berry_enable_hunger = true
+#berry_enable_energy = true
+#berry_enable_weather = true
+#berry_enable_seasons = true
+
+###############################################################################
+
+# Starting Items
+
+###############################################################################
+
+#berry_give_initial_stuff = true
+
+#berry_initial_stuff =
+
+# berry:wood_axe,
+
+# berry:wood_pickaxe,
+
+# berry:torch 32,
+
+# berry:bread 8,
+
+# berry:campfire
+
+###############################################################################
+
+# World
+
+###############################################################################
+
+#berry_enable_dynamic_parcels = true
+#berry_enable_zoning = true
+
+#berry_default_parcel_size = 20
+#berry_max_parcel_size = 256
+
+#berry_enable_water_building = true
+#berry_auto_foundation = true
+
+# outline
+
+# filled
+
+# hover
+
+# pillar
+
+# raft
+
+#
+
+#berry_foundation_default_mode = outline
+
+###############################################################################
+
+# Property & Access
+
+###############################################################################
+
+#berry_enable_property_acl = true
+#berry_enable_buildbond = true
+
+#berry_enable_keys = true
+#berry_enable_temporary_keys = true
+
+#berry_buildbond_default_duration = 7200
+
+###############################################################################
+
+# Social
+
+###############################################################################
+
+#berry_enable_friendship = true
+
+#berry_enable_consent_system = true
+
+#berry_enable_handlink = true
+#berry_enable_hug = true
+#berry_enable_carry = true
+
+#berry_enable_chat_bubbles = true
+
+###############################################################################
+
+# Animals
+
+###############################################################################
+
+#berry_enable_animals = true
+#berry_enable_pet_ownership = true
+#berry_enable_animal_tracking = true
+#berry_enable_animal_trust = true
+
+# protected
+
+# wild_only
+
+# true
+
+# false
+
+#
+
+#berry_allow_animal_damage = protected
+
+###############################################################################
+
+# Creator
+
+###############################################################################
+
+#berry_enable_canvas = true
+#berry_enable_form_workshop = true
+#berry_enable_clay_builder = true
+#berry_enable_dough_builder = true
+#berry_enable_wood_workshop = true
+
+#berry_enable_active_crafting = true
+
+###############################################################################
+
+# Canvas
+
+###############################################################################
+
+#berry_max_canvas_width = 1024
+#berry_max_canvas_height = 1024
+
+###############################################################################
+
+# Advanced Crafting
+
+###############################################################################
+
+#berry_advanced_crafting_grid = false
+
+# Default:
+
+# 9
+
+#
+
+# Berry Studio:
+
+# 25
+
+# 50
+
+# 100
+
+#
+
+#berry_advanced_crafting_size = 100
+
+###############################################################################
+
+# Photo Mode
+
+###############################################################################
+
+#berry_enable_photo_mode = true
+#berry_enable_pose_sync = true
+#berry_enable_self_timer = true
+
+###############################################################################
+
+# Camera
+
+###############################################################################
+
+# first_person
+
+# third_person
+
+# auto
+
+#
+
+#berry_default_camera = third_person
+
+###############################################################################
+
+# UI
+
+###############################################################################
+
+# berry
+
+# classic
+
+# minimal
+
+# debug
+
+#
+
+#berry_ui_style = berry
+
+#berry_enable_profile_markers = true
+#berry_enable_berry_cursor = true
+
+###############################################################################
+
+# Privacy
+
+###############################################################################
+
+# ask
+
+# public
+
+# friends
+
+# friend3
+
+# household
+
+# invisible
+
+#
+
+#berry_default_trace_privacy = ask
+
+###############################################################################
+
+# Performance
+
+###############################################################################
+
+#berry_dynamic_media_budget_mb = 256
+#berry_max_custom_assets_per_player = 128
+
+# low
+
+# medium
+
+# high
+
+# original
+
+#
+
+#berry_creator_asset_default_lod = medium
+
+###############################################################################
+
+# Building
+
+###############################################################################
+
+#berry_boundary_clearance = 0.25
+#berry_strict_boundary_check = true
+
+###############################################################################
+
+# Dangerous Mechanics
+
+###############################################################################
+
+#berry_enable_fire = auto
+#berry_enable_tnt = false
+#berry_tnt_radius = 3
+
+###############################################################################
+
+# Death
+
+###############################################################################
+
+# keep
+
+# drop
+
+# bones
+
+#
+
+#berry_death_inventory_mode = keep
+
+###############################################################################
+
+# Logging
+
+###############################################################################
+
+#berry_log_player_actions = true
+#berry_log_non_player_actions = false
+#berry_enable_audit_log = true
+
+###############################################################################
+
+# Creator Content
+
+###############################################################################
+
+#berry_allow_asset_export = true
+#berry_allow_public_asset_uploads = false
+
+###############################################################################
+
+# Compatibility
+
+###############################################################################
+
+#berry_enable_mineclonia_compat = true
+#berry_replace_default_inventory = true
+#berry_replace_default_hud = true
+#berry_replace_default_skin_ui = true

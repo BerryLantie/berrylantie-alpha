@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BerryLantie Blueprint Manifest Example",
+  "type": "object",
+  "required": [
+    "format",
+    "format_version",
+    "id",
+    "title",
+    "content_hash"
+  ],
+  "properties": {
+    "format": {
+      "const": "blb"
+    },
+    "format_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+:[a-z0-9_./-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_hash": {
+      "type": "string",
+      "pattern": "^sha256:"
+    }
+  },
+  "additionalProperties": true
+}

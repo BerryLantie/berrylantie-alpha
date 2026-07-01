@@ -1,0 +1,116 @@
+# BerryLantie settings
+
+# Core gameplay
+berry_preset (BerryLantie preset) enum hearth cozy,hearth,survival,creator,roleplay,development
+berry_creative_mode (Berry creative mode) bool false
+berry_game_mode (Default game mode) enum hearth hearth,survival,creative,studio,roleplay
+berry_enable_damage (Enable damage) bool true
+berry_enable_hunger (Enable hunger) bool true
+berry_enable_energy (Enable energy) bool true
+berry_enable_weather (Enable weather) bool true
+berry_enable_seasons (Enable seasons) bool true
+berry_give_initial_stuff (Give initial items) bool true
+berry_initial_home_kit (Initial home kit) bool true
+berry_initial_creator_kit (Initial creator kit) bool false
+
+# World and building
+berry_enable_dynamic_parcels (Dynamic land parcels) bool true
+berry_enable_zoning (Enable zoning) bool true
+berry_default_parcel_size (Default parcel size) int 20 8 256
+berry_max_parcel_size (Maximum parcel size) int 256 16 4096
+berry_allow_water_building (Allow water building) bool true
+berry_auto_foundation (Automatic foundation) bool true
+berry_foundation_default_padding (Foundation padding) int 1 0 32
+berry_foundation_default_mode (Foundation mode) enum outline outline,filled,hover,pillar,raft
+berry_strict_boundary_check (Strict boundary check) bool true
+berry_boundary_clearance (Boundary clearance) float 0.25 0.0 16.0
+berry_allow_touch_border (Allow touching parcel border) bool false
+
+# Property and access
+berry_enable_property_acl (Property access control) bool true
+berry_enable_keys (Hearth keys) bool true
+berry_enable_temporary_keys (Temporary keys) bool true
+berry_enable_contracts (Property contracts) bool true
+berry_enable_buildbond (BuildBond sessions) bool true
+berry_min_friendship_for_buildbond (Minimum friendship for BuildBond) int 3 0 5
+berry_buildbond_default_duration (BuildBond duration seconds) int 7200 60 86400
+berry_buildbond_enable_rollback (BuildBond rollback) bool true
+
+# Social and consent
+berry_enable_friendship (Friendship system) bool true
+berry_enable_consent_system (Consent system) bool true
+berry_enable_emotes (Emotes) bool true
+berry_enable_handlink (Hand holding) bool true
+berry_enable_hug (Hug interaction) bool true
+berry_enable_carry (Carry interaction) bool true
+berry_default_trace_privacy (Default trace privacy) enum ask ask,public,friends,friend3,household,invisible
+berry_enable_quiet_mode (NookMode) bool true
+berry_quiet_mode_default (Default NookMode) bool false
+
+# Animals
+berry_enable_animals (Animals) bool true
+berry_enable_pet_ownership (Pet ownership) bool true
+berry_enable_animal_trust (Animal trust) bool true
+berry_enable_animal_adoption (Animal adoption) bool true
+berry_enable_animal_tracking (Animal tracking) bool true
+berry_enable_resident_animals (Resident animals) bool true
+berry_allow_pet_kidnapping (Allow pet kidnapping) bool false
+berry_allow_animal_damage (Animal damage policy) enum protected protected,wild_only,true,false
+berry_animal_safe_zone_margin (Animal safe-zone margin) float 8.0 0.0 128.0
+
+# Creator
+berry_enable_canvas (BerryCanvas) bool true
+berry_enable_wear_designer (BerryWear) bool true
+berry_enable_form_workshop (BerryForm) bool true
+berry_enable_clay_builder (Clay builder) bool true
+berry_enable_dough_builder (Dough builder) bool true
+berry_enable_wood_workshop (Wood workshop) bool true
+berry_enable_active_crafting (ActiveCraft) bool true
+berry_max_canvas_width (Maximum canvas width) int 1024 8 8192
+berry_max_canvas_height (Maximum canvas height) int 1024 8 8192
+berry_max_creator_texture_size (Maximum creator texture size) int 1024 64 8192
+berry_advanced_crafting_grid (Advanced crafting grid) bool false
+berry_advanced_crafting_size (Advanced crafting size) int 100 9 100
+berry_activecraft_difficulty (ActiveCraft difficulty) enum assisted relaxed,assisted,active,expert
+berry_activecraft_allow_auto (Allow automatic crafting) bool true
+berry_activecraft_progressive_failure (Progressive failure) bool true
+
+# UI and camera
+berry_ui_style (UI style) enum berry berry,classic,minimal,debug
+berry_enable_berry_cursor (Berry cursor companion) bool true
+berry_enable_chat_bubbles (Chat bubbles) bool true
+berry_enable_profile_markers (Profile markers) bool true
+berry_default_camera (Default camera) enum third_person third_person,first_person,auto
+berry_enable_photo_mode (Photo mode) bool true
+berry_enable_minimap_trace (Minimap trace) bool true
+
+# Performance
+berry_dynamic_media_budget_mb (Dynamic media budget MB) int 256 32 2048
+berry_max_custom_assets_per_player (Maximum custom assets per player) int 128 0 4096
+berry_max_active_interactions_per_player (Maximum active interactions per player) int 3 1 16
+berry_enable_lod (Enable LOD) bool true
+berry_creator_asset_default_lod (Default creator asset LOD) enum medium low,medium,high,original
+
+# Safety and moderation
+berry_log_player_actions (Log player actions) bool true
+berry_log_non_player_actions (Log non-player actions) bool false
+berry_enable_audit_log (Audit log) bool true
+berry_enable_rollback (Rollback) bool true
+berry_enable_content_moderation (Content moderation) bool true
+berry_allow_public_asset_uploads (Allow public asset uploads) bool false
+berry_allow_asset_export (Allow asset export) bool true
+
+# Compatibility
+berry_enable_mineclonia_compat (Mineclonia compatibility) bool true
+berry_replace_default_inventory (Replace default inventory) bool true
+berry_replace_default_hud (Replace default HUD) bool true
+berry_replace_default_skin_ui (Replace default skin UI) bool true
+
+# Hazards and death
+berry_enable_fire (Fire) enum auto auto,true,false
+berry_enable_tnt (TNT) enum false auto,true,false
+berry_tnt_radius (TNT radius) int 3 0 16
+berry_enable_lavacooling (Lavacooling) bool true
+berry_death_inventory_mode (Death inventory mode) enum keep keep,drop,bones
+berry_share_bones_time (Bones share time) int 1200 0
+berry_bones_position_message (Inform player about bones) bool false
