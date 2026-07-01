@@ -16,6 +16,8 @@ life simulator. Its world follows its own rules: objects have weight,
 buildings require support, friendships unlock meaningful cooperation, and
 damaged structures can be repaired instead of simply disappearing.
 
+![BerryLantie Icon](docs/berrylantie_icon.png)
+
 ## Project Status
 
 BerryLantie is currently under active design and development. Some systems in
