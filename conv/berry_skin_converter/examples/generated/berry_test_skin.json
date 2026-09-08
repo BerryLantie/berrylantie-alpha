@@ -1,0 +1,24 @@
+{
+  "format": "BerryLuantiSkinOBJ",
+  "version": 1,
+  "source": "/mnt/data/berry_skin_converter/examples/berry_test_skin.png",
+  "source_was_legacy": false,
+  "texture_size": [
+    64,
+    64
+  ],
+  "skin_scale": 1,
+  "model_type": "classic",
+  "auto_detected_model_type": "classic",
+  "outer_layer": true,
+  "entity_height_obj_units": 18.0,
+  "luanti_height_nodes": 1.8,
+  "obj": "berry_test_skin.obj",
+  "texture": "berry_test_skin.png",
+  "triangles": 144,
+  "vertices": 288,
+  "notes": [
+    "Luanti OBJ tidak menggunakan file MTL; pasang PNG melalui properti textures di Lua.",
+    "OBJ bersifat statis dan tidak menyimpan rig atau animasi."
+  ]
+}

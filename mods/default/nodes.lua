@@ -2968,3 +2968,20 @@ default.register_leafdecay({
 	leaves = {"default:pine_bush_needles"},
 	radius = 1,
 })
+
+minetest.register_node("default:crafting_table", {
+	description = S("Crafting Table"),
+	tiles = {"default_wood.png"},
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	groups = {choppy = 2, oddly_breakable_by_hand = 2, flammable = 3, wood = 1},
+	sounds = default.node_sound_wood_defaults(),
+})
+
+minetest.register_craft({
+	output = "default:crafting_table",
+	recipe = {
+		{"group:wood", "group:wood"},
+		{"group:wood", "group:wood"},
+	},
+})

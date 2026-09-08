@@ -1,0 +1,2 @@
+berry_quest_hud_x (Quest HUD jarak dari kiri) int 30 0 800
+berry_quest_hud_y (Quest HUD jarak dari atas) int 105 0 800

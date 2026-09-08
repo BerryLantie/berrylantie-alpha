@@ -1,0 +1,27 @@
+# --------------------------------------------------
+# BerryLantie world.mt — copy to <world>/world.mt
+# --------------------------------------------------
+enable_damage = true
+creative_mode = true
+gameid = berrylantie
+world_name = BerryLantie World
+server_announce = false
+
+# SQLite backends (fast for local / small servers)
+backend = sqlite3
+player_backend = sqlite3
+auth_backend = sqlite3
+mod_storage_backend = sqlite3
+
+# --------------------------------------------------
+# PostgreSQL — uncomment these and comment sqlite above
+# when migrating to production (see docs/postgres_migration.md)
+# --------------------------------------------------
+# backend = postgresql
+# pgsql_connection = host=127.0.0.1 port=5432 user=luanti password=CHANGEME dbname=luanti_world
+# player_backend = postgresql
+# pgsql_player_connection = host=127.0.0.1 port=5432 user=luanti password=CHANGEME dbname=luanti_players
+# auth_backend = postgresql
+# pgsql_auth_connection = host=127.0.0.1 port=5432 user=luanti password=CHANGEME dbname=luanti_auth
+# mod_storage_backend = postgresql
+# pgsql_mod_storage_connection = host=127.0.0.1 port=5432 user=luanti password=CHANGEME dbname=luanti_mod_storage

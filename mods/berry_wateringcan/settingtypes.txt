@@ -1,0 +1,3 @@
+berry_wateringcan_max_uses (Berry Watering Can max uses) int 16 1 999
+berry_wateringcan_radius (Berry Watering Can watering radius) int 1 0 4
+berry_wateringcan_wet_duration (Wet soil duration (seconds)) int 21600 60 2592000

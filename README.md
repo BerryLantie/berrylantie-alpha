@@ -1,732 +1,269 @@
 # BerryLantie
 
-[![Default License: MIT](https://img.shields.io/badge/Default%20License-MIT-yellow.svg)](LICENSE)
 [![Engine: Luanti](https://img.shields.io/badge/Engine-Luanti-5c9c3b.svg)](https://www.luanti.org/)
-[![Status: In Development](https://img.shields.io/badge/Status-In%20Development-orange.svg)](#project-status)
+[![Status: In Development](https://img.shields.io/badge/Status-In%20Development-orange.svg)](#status)
 
 > **Build a home. Grow a friendship. Keep the world standing.**
 
-BerryLantie is an in-development **living social construction sandbox** built
-for the [Luanti](https://www.luanti.org/) engine.
+BerryLantie is an in-development living social construction sandbox for the
+[Luanti](https://www.luanti.org/) engine. It combines an editable voxel world,
+cozy survival, collaborative construction, daily objectives, living creatures,
+property permissions, and repair-focused world design.
 
-It combines an editable voxel world, cozy social play, lightweight survival,
-collaborative construction, living creatures, and creator-oriented systems.
-BerryLantie is not intended to be a direct Minecraft clone or a conventional
-life simulator. Its world follows its own rules: objects have weight,
-buildings require support, friendships unlock meaningful cooperation, and
-damaged structures can be repaired instead of simply disappearing.
+BerryLantie is not a direct Minecraft clone or a conventional life simulator.
+Its long-term direction includes supported construction, scaffolding, anchors,
+falling debris, friendship, and community recovery.
 
-![BerryLantie Icon](docs/berrylantie_icon.png)
+## Status
 
-## Project Status
+The current milestone is **`0.1.0-alpha`**. The repository contains a working
+prototype with partial systems; it is not yet a finished release.
 
-BerryLantie is currently under active design and development. Some systems in
-this document are experimental or planned for later versions.
+### Implemented prototype systems
 
-The first playable versions are intended to focus on:
+- Berry Profile stored in player metadata, with onboarding state and BACC export;
+- third-person camera default and `C` perspective toggle;
+- tap/hold input abstraction and RMB Quick Arrange furniture movement;
+- parcel ownership, trusted builders, and server-side permission checks;
+- starter Hearth templates and home spawn;
+- Archana Berry living companion and tutorial quest chain;
+- daily quest generation, progress hooks, HUD/journal, and random item rewards;
+- scaffolding, bridge repair, crate, and town notice board prototype;
+- bubble chat, touch controls, and expanded inventory prototype;
+- optional watering can with soil/crop quest tracking and reward integration.
 
-- exploration and basic survival;
-- block placement and structural support;
-- scaffolding;
-- Sky Nails and Sky Glue;
-- the Sky Anchor Puller;
-- falling objects, debris, and repair;
-- property ownership and safe permissions;
-- friendship-based cooperative building;
-- at least one signature living creature.
+### Partial or not yet implemented
 
-## Core Identity
+- quest progress is still in memory and does not survive a server restart;
+- free cursor support is design-only; stock Luanti uses the fallback interaction;
+- Quick Arrange has no visual valid/invalid placement preview;
+- parcel permission persistence and some migration paths need hardening;
+- friendship, BuildBond, emotes, economy, and event quests are not implemented;
+- Sky Nail, Sky Glue, Anchor Puller, falling objects, and debris recovery are
+	planned structural systems, not shipped features;
+- `berry_wateringcan` is present in the repository but is not enabled by the
+	current `game.conf`; it also has no normal craft recipe.
 
-BerryLantie is a:
+See [`IMPLEMENTATION_STATUS.md`](IMPLEMENTATION_STATUS.md),
+[`docs/Core-Concept.md`](docs/Core-Concept.md), and [`TEST_MATRIX.md`](TEST_MATRIX.md)
+for more detailed and sometimes lower-level status notes.
 
-> **Living Open-World Social Construction Sandbox**
+## Core gameplay loop
 
-Its main design pillars are:
+```text
+Join
+→ Create or load a Berry Profile
+→ Receive a starter Hearth
+→ Meet Archana Berry
+→ Gather and craft
+→ Place scaffolding and repair structures
+→ Build or rearrange furniture
+→ Complete daily objectives
+→ Claim random rewards
+→ Return later and continue
+```
 
-1. **Build freely.**
-2. **Build logically.**
-3. **Build together.**
-4. **Live with the world.**
-5. **Repair what has been damaged.**
+The final step is currently limited by the known in-memory quest persistence
+gap. Player profile metadata and several other systems do persist.
 
-## Editable Voxel World
+## Construction identity
 
-Players can explore, mine, reshape, and develop the world.
+BerryLantie aims for construction rules that are understandable rather than
+fully engineering-accurate:
 
-Possible creations include:
+- terrain, foundations, pillars, beams, and scaffolding can support structures;
+- bamboo is lightweight and renewable;
+- wood is accessible and suitable for starter homes;
+- stone is heavy and resistant to fire;
+- metal is expensive and suitable for reinforced frames;
+- future Sky Nails and Sky Glue will support intentional suspended construction.
 
-- homes and farms;
-- workshops and shops;
-- roads and bridges;
-- railway lines and stations;
-- schools and public facilities;
-- parks and town squares;
-- entire towns and community projects.
-
-Luanti provides the technical foundation. BerryLantie supplies its own visual
-language, construction rules, creatures, social systems, world modes, user
-interface, and gameplay identity.
-
-## Semi-Realistic Construction
-
-Most ordinary blocks and objects cannot remain suspended without support.
-A structure may be supported by:
-
-- terrain;
-- foundations;
-- pillars;
-- structural beams;
-- reinforcement;
-- scaffolding;
-- Sky Nails;
-- Sky Glue.
-
-The construction model is designed to be understandable rather than fully
-engineering-accurate.
+The principle is:
 
 > **Every object should have a reason why it does not fall.**
 
-### Structural Materials
+The anchor and falling systems remain planned and are not currently available.
 
-#### Bamboo
+## Social and property rules
 
-- cheap and renewable;
-- lightweight and flexible;
-- suitable for simple scaffolding;
-- easy to move;
-- vulnerable to fire and heavy impact.
-
-#### Wood
-
-- easy to obtain and nail;
-- suitable for starter homes;
-- relatively lightweight;
-- vulnerable to fire;
-- connections may loosen under high stress.
-
-#### Stone
-
-- heavy and fire-resistant;
-- strong before cracking;
-- requires stronger support;
-- may form dangerous debris when it falls.
-
-#### Metal
-
-- expensive and heavy;
-- suitable for large or tall structures;
-- resistant to minor explosions;
-- may bend before breaking;
-- ideal for reinforced frames and industrial scaffolding.
-
-## Scaffolding
-
-Scaffolding is more than a climbing block. It acts as:
-
-- a ladder;
-- a working platform;
-- temporary structural support;
-- a movable construction network.
-
-Planned variants include bamboo, wood, and metal scaffolding. Connected
-scaffolding can share support through its network. One anchored segment may
-support additional connected sections without requiring every segment to be
-individually glued, as long as the network remains within its load capacity.
-
-## Sky Construction
-
-### Sky Nail
-
-The **Sky Nail** is designed for wood, bamboo, furniture, and other lightweight
-materials. It allows a compatible object to remain suspended without a normal
-pillar or foundation.
-
-### Sky Glue
-
-The **Sky Glue** is a nearly universal construction anchor. It can support many
-materials and objects, but it does not make them indestructible. Its effective
-strength depends on weight, material, quality, damage, and world conditions.
-
-### Sky Anchor Puller
-
-Sky Nails and hardened Sky Glue are not removed through ordinary hand
-interaction. Players use the **Sky Anchor Puller**, a compact pry-like tool with
-a thick head and extraction groove.
-
-This makes structural removal intentional and reduces accidental collapses.
-When a dangerous anchor is targeted, BerryLantie may warn the player about the
-estimated consequences before removal.
-
-## Falling Objects, Debris, and Repair
-
-Unsupported objects may:
-
-- fall;
-- tilt;
-- crack;
-- break into reusable debris;
-- damage nearby objects after impact.
-
-Debris may retain information such as its material, color, ownership,
-blueprint section, former position, and damage state. Repair tools can use this
-information to help restore damaged structures.
-
-Destruction is intended to create recovery gameplay rather than only permanent
-loss.
-
-## World Modes
-
-### Peaceful World
-
-A cozy world for building, exploration, creativity, and social play.
-
-- hostile creatures are rare or disabled;
-- accidentally hit creatures usually flee instead of attacking;
-- survival pressure is minimal;
-- structural gravity remains active;
-- fireworks and accidents may still damage construction;
-- most debris can be recovered.
-
-Peaceful World is safer, but it is not Creative Mode.
-
-### Normal World
-
-The balanced BerryLantie experience.
-
-- hostile creatures may appear in dangerous areas or at night;
-- wild creatures may defend themselves;
-- fire and weather can damage weak structures;
-- towns may experience local threats;
-- players balance exploration, survival, construction, and community life.
-
-### Hard / Apocalypse World
-
-A community-focused crisis mode featuring possibilities such as:
-
-- raids and large creature migrations;
-- destructive storms and fires;
-- damaged infrastructure;
-- dangerous environmental zones;
-- giant world events and colossal creatures;
-- evacuation, defense, salvage, and reconstruction.
-
-The goal is not only to survive personally, but to protect and rebuild the
-community.
-
-## Social Systems
-
-BerryLantie treats social interaction as gameplay rather than only chat.
-Planned systems include:
-
-- friendship levels from 1 to 20;
-- paired, consent-based emotes;
-- shared activities;
-- collaborative construction;
-- town communities and guilds;
-- relationship titles;
-- property and permission management.
-
-### Friendship Level 3 and BuildBond
-
-At Friendship Level 3, trusted players may unlock **BuildBond**. The property
-owner can grant separate permissions such as:
-
-- placing or breaking blocks;
-- moving furniture;
-- painting and landscaping;
-- using scaffolding;
-- applying Sky Nails or Sky Glue;
-- removing anchors;
-- modifying foundations;
-- managing permissions.
-
-Dangerous permissions are disabled by default.
-
-Friendship does not automatically grant authority:
+BerryLantie separates friendship from authority:
 
 ```text
 Friendship
 != Building permission
 != Storage access
-!= Tracking permission
 != Property ownership
 ```
 
-A town or property may allow access for the owner, invited players, friends,
-guild members, trusted builders, or everyone. Public access does not
-necessarily include editing rights.
+Public visiting does not automatically grant editing rights. Parcel permissions
+are checked server-side for supported actions such as furniture movement and
+block placement. The planned social/friendship layer has not been implemented.
 
-## Starter Home
+## BerryLantie mods
 
-New players may receive a practical starter home and personal plot rather than
-a tiny shelter. The starting property may include:
+The following custom mods are enabled by the current `game.conf`:
 
-- a bedroom;
-- a living area;
-- a small kitchen;
-- basic storage;
-- a workshop corner;
-- a front yard and small garden;
-- room for expansion.
+| Mod | Role |
+|---|---|
+| `berry_core` | Namespace, logging, and event bus |
+| `berry_profile` | Player profile and onboarding |
+| `berry_input` | Tap/hold input state |
+| `berry_camera` | Camera perspective management |
+| `berry_interaction` | RMB tap/hold routing |
+| `berry_arrange` | Quick Arrange furniture movement |
+| `berry_property` | Parcels and permissions |
+| `berry_quest` | Unified quest lifecycle |
+| `berry_daily` | Daily quests and reward tables |
+| `berry_home` | Starter Hearth construction |
+| `berry_quest_ui` | Quest HUD and journal |
+| `berry_archana_living` | Archana companion and tutorial |
+| `berry_controls` | Touch interaction settings |
+| `berry_structure` | Scaffolding and bridge prototype |
+| `berry_chat` | Bubble chat |
+| `berry_inventory` | Belt, pouch, offhand, and backpack prototype |
 
-The starter home is a beginning, not a permanent limit.
+`berry_wateringcan` is an optional repository mod and is intentionally listed
+separately because it is not enabled in `game.conf` yet. The repository also
+contains inherited and third-party mods used by the game; they are not all
+BerryLantie-original systems.
 
-## Living World
+## Daily quests and rewards
 
-BerryLantie creatures are intended to feel like inhabitants rather than only
-enemies or resource containers.
+Daily objectives cover gathering, crafting, planting, construction, furniture,
+creatures, exploration, and fishing hooks where their supporting mods are
+available. Completing an active quest can grant weighted random Luanti items,
+including occasional bonus or jackpot items.
 
-### Sprout Pet
+The optional watering can integrates with this system as follows:
 
-A small walking plant companion with roots that can enter soft soil, grip hard
-surfaces, bend while being carried, and express mood through movement.
+1. Filling it advances the `water_source` collection objective.
+2. Watering soil or crops advances `farming:soil` or `crop` objectives.
+3. Reaching the objective count automatically completes the quest.
+4. `berry_quest` adds the reward to the player's inventory and sends a reward
+	 notification.
 
-### Elastic Oak
-
-A living walking tree whose flexible roots may become tangled. Players can
-help free it without treating the creature as an ordinary monster.
-
-### Living Flora
-
-Living plants may appear as companions, walking trees, spirits, humanoid
-plant hybrids, or unusual natural anomalies. Not every encounter is combat;
-some creatures require care, rescue, observation, or environmental
-interaction.
-
-## Character Style
-
-BerryLantie targets a **soft cuboid anime** style:
-
-- blocky proportions connected to the voxel world;
-- lightly beveled limbs;
-- expressive anime-inspired faces;
-- low-poly 3D hair;
-- modular clothing and accessories;
-- lightweight rigs suitable for multiplayer.
-
-## Creator and Music Systems
-
-Planned creative systems may include:
-
-- building blueprints;
-- furniture and clothing creation;
-- painting, sculpture, pottery, and woodworking;
-- avatar customization;
-- piano, keyboard, violin, guitar, flute, angklung, cajon, drums, and other
-  instruments;
-- synchronized multiplayer performances;
-- custom disc labels and cover art;
-- MIDI import and export where legally permitted.
+Watering does not grant a reward on every use; the reward belongs to the quest
+completion. Quest progress persistence is still a known limitation.
 
 ## Installation
 
-### ContentDB
+BerryLantie is a complete Luanti game. Install it in the `games` directory,
+not inside `mods`.
 
-When BerryLantie becomes available on ContentDB:
+### Windows
 
-1. Open Luanti.
-2. Select **Content**.
-3. Select **Browse Online Content**.
-4. Search for **BerryLantie**.
-5. Select **Install**.
+1. Start Luanti and open **About → Open User Data Directory**.
+2. Close Luanti before copying files.
+3. Copy this repository to the `games` directory.
 
-### Manual Installation
-
-#### 1. Download BerryLantie
-
-Download the repository as a ZIP archive or clone it with Git:
-
-```bash
-git clone https://github.com/OWNER/berrylantie.git
-```
-
-Replace `OWNER` with the actual GitHub organization or account name.
-
-#### 2. Extract and rename the folder
-
-Extract the downloaded archive and rename the resulting folder to:
-
-```text
-berrylantie
-```
-
-The game directory must not contain an unnecessary nested folder.
-
-Correct:
-
-```text
-berrylantie/
-├── game.conf
-├── README.md
-├── LICENSE
-└── mods/
-```
-
-Incorrect:
-
-```text
-berrylantie/
-└── BerryLantie-main/
-    ├── game.conf
-    └── mods/
-```
-
-The `game.conf` file must be located directly inside the `berrylantie`
-directory.
-
----
-
-## Windows
-
-### Recommended method
-
-1. Start Luanti.
-2. Open the **About** tab.
-3. Select **Open User Data Directory**.
-4. Close Luanti before copying the game.
-5. Open or create the `games` directory.
-6. Copy the `berrylantie` folder into it.
-
-The final structure should be:
-
-```text
-<User Data Directory>\
-└── games\
-    └── berrylantie\
-        ├── game.conf
-        ├── README.md
-        ├── LICENSE
-        └── mods\
-```
-
-### Windows user-data location
-
-For a Windows installation using the legacy Minetest user-data directory, the
-path is commonly:
+The usual legacy path is:
 
 ```text
 C:\Users\<Username>\AppData\Roaming\minetest\games\berrylantie
 ```
 
-For example, when the Windows account name is `Administrator`:
+For the `Administrator` account:
 
 ```text
 C:\Users\Administrator\AppData\Roaming\minetest\games\berrylantie
 ```
 
-The same location can be written using the Windows environment variable:
+Portable Luanti builds may instead use:
 
 ```text
-%APPDATA%\minetest\games\berrylantie
+<Luanti installation>\games\berrylantie
 ```
 
-To open it quickly:
+Do not put the game in the `bin` directory.
 
-1. Press `Windows + R`.
-2. Enter:
+### GNU/Linux
 
-```text
-%APPDATA%\minetest\games
-```
-
-3. Press Enter.
-4. Create the `games` directory if it does not already exist.
-5. Copy the `berrylantie` folder into it.
-
-Some Luanti installations may use a different user-data directory. When the
-path above does not exist, use:
-
-```text
-Luanti → About → Open User Data Directory
-```
-
-Then place BerryLantie inside its `games` subdirectory.
-
-### Windows portable build
-
-For an older portable or run-in-place build, the game may instead be stored
-beside the Luanti executable:
-
-```text
-<Luanti installation folder>\games\berrylantie
-```
-
-Example:
-
-```text
-D:\Games\Luanti\games\berrylantie
-```
-
-Do not install BerryLantie inside the `bin` directory.
-
----
-
-## GNU/Linux
-
-### Recommended user installation
-
-Place BerryLantie in:
+Place the game in the active Luanti user-data directory, commonly:
 
 ```text
 ~/.minetest/games/berrylantie
 ```
 
-Example:
+Use **About → Open User Data Directory** when the installation uses another
+location.
 
-```text
-/home/alex/.minetest/games/berrylantie
-```
+### Verify the folder layout
 
-The leading dot makes `.minetest` a hidden directory.
-
-To show hidden files in many Linux file managers, press:
-
-```text
-Ctrl + H
-```
-
-You may also install it from a terminal:
-
-```bash
-mkdir -p ~/.minetest/games
-cp -r berrylantie ~/.minetest/games/berrylantie
-```
-
-If BerryLantie was downloaded as a ZIP archive:
-
-```bash
-unzip BerryLantie-main.zip
-mv BerryLantie-main berrylantie
-mkdir -p ~/.minetest/games
-mv berrylantie ~/.minetest/games/
-```
-
-Some Luanti packages may use another user-data location. To find the active
-location:
-
-```text
-Luanti → About → Open User Data Directory
-```
-
-Then place the game inside:
-
-```text
-<User Data Directory>/games/berrylantie
-```
-
-### System-wide installation
-
-A system administrator may install the game into the system-wide Luanti games
-directory. The exact path depends on the Linux distribution and package.
-
-A user-local installation is recommended because it:
-
-* does not require root access;
-* is easier to update;
-* does not modify package-managed files;
-* keeps BerryLantie separate from the system installation.
-
----
-
-## Verify the installation
-
-Before starting Luanti, verify that the directory contains:
+The game file must be directly inside the game folder:
 
 ```text
 berrylantie/
 ├── game.conf
 ├── mods/
 ├── README.md
-└── LICENSE
+└── LICENSE.txt
 ```
 
-The most important file is:
+Avoid an extra archive directory such as
+`berrylantie/BerryLantie-main/game.conf`.
 
-```text
-berrylantie/game.conf
-```
-
-If the path looks like this:
-
-```text
-berrylantie/berrylantie/game.conf
-```
-
-move the inner contents one directory upward.
-
----
-
-## Start BerryLantie
+## Start the game
 
 1. Start Luanti.
 2. Select **Start Game**.
 3. Create a new world.
-4. Select **BerryLantie** from the game list.
-5. Choose the desired map generator and world settings.
-6. Start the world.
+4. Select **BerryLantie**.
+5. Choose world settings and start the world.
 
-BerryLantie is a complete Luanti game. It should be placed in the `games`
-directory, not in the `mods` directory.
+The configured minimum engine version is Luanti/Minetest **5.10**. Development
+targets Luanti **5.12+**; compatibility with every engine release is not
+guaranteed.
 
-Correct:
+## Useful commands
 
-```text
-games/berrylantie
-```
+Player-facing commands include:
 
-Incorrect:
+- `/berry_profile` — inspect the current Berry Profile;
+- `/berry_template` — choose a starter home template;
+- `/berry_foundation` — choose a foundation style;
+- `/berry_place_hearth` — place the starter Hearth;
+- `/berry_camera toggle` — switch camera perspective;
+- `/berry_quests` — open the quest journal;
+- `/berry_hud_reload` — refresh the quest HUD.
 
-```text
-mods/berrylantie
-```
+The repository also contains privileged or development commands for parcels,
+Archana, structures, and watering-can testing. These should not be treated as
+normal player progression commands; for example, `/berry_wateringcan_give`
+requires the `give` privilege.
 
----
+## Updating and backups
 
-## Updating BerryLantie
-
-Before updating, back up important worlds.
-
-Worlds are normally stored separately from the game directory:
+Back up worlds before updating the game. Worlds are normally stored separately
+from the game directory under the active Luanti user-data directory:
 
 ```text
 <User Data Directory>/worlds/
 ```
 
-To update a manual installation:
+Replace game files with the new version while keeping the `worlds` directory.
+Do not delete worlds during an update.
 
-1. Close Luanti.
-2. Back up the existing `berrylantie` directory if it contains local changes.
-3. Download the new release.
-4. Replace the old game files with the new version.
-5. Keep your worlds in the `worlds` directory.
-6. Start Luanti and verify the game version.
+## Performance and compatibility goals
 
-Do not delete the `worlds` directory when updating BerryLantie.
-
----
-
-## Troubleshooting
-
-### BerryLantie does not appear in the game list
-
-Check that:
-
-* the folder is named `berrylantie`;
-* `game.conf` is directly inside that folder;
-* the folder is inside the active Luanti `games` directory;
-* Luanti was restarted after installation;
-* the archive was fully extracted.
-
-### The `games` folder does not exist
-
-Create it manually inside the Luanti user-data directory:
-
-```text
-<User Data Directory>/games/
-```
-
-Then copy BerryLantie into it.
-
-### The wrong data directory was used
-
-Open:
-
-```text
-Luanti → About → Open User Data Directory
-```
-
-This opens the directory currently used by that Luanti installation.
-
-## Compatibility
-
-BerryLantie targets current stable Luanti versions. Individual releases should
-state their minimum supported engine version. Older versions may not work when
-newer APIs, rendering behavior, networking features, or engine fixes are
-required.
-
-## Performance Goals
-
-BerryLantie aims to scale across a wide range of devices through:
-
-- event-driven structural checks;
-- no full-world physics scan every frame;
-- localized debris simulation;
-- lightweight creature behavior;
-- low-poly models and texture atlases;
-- level-of-detail systems;
-- server-authoritative permissions;
-- limited active structural regions.
-
-Structural stability should normally be recalculated only after relevant
-changes such as block placement, support removal, anchor removal, explosions,
-structure movement, area loading, or world events.
-
-## Modding
-
-BerryLantie is built on Luanti and is intended to remain extensible. Mods may
-add creatures, furniture, materials, tools, biomes, structures, activities,
-instruments, clothing, and world events.
-
-Extensions should respect BerryLantie's ownership rules, server permissions,
-compatibility guidelines, and world grammar.
+The project aims to use localized structural checks, lightweight creature
+behavior, low-poly assets, server-authoritative permissions, and limited active
+simulation regions. These are design goals; profiling and compatibility testing
+are still ongoing.
 
 ## Contributing
 
-Contributions may include Lua programming, models, textures, sounds, music,
-animation, game design, documentation, testing, accessibility, translations,
-and performance profiling.
-
-Before implementing a major feature, open an issue or discussion so its design
-can be reviewed against BerryLantie's identity and compatibility goals.
-
-A new feature should strengthen at least one of these areas:
-
-- construction;
-- creativity;
-- social cooperation;
-- exploration;
-- living ecology;
-- world recovery.
-
-## Design Principles
-
-- Realism should create understandable consequences, not unnecessary work.
-- Fantasy should provide freedom without removing all rules.
-- Friendship should create opportunities, not automatic authority.
-- Destruction should create repair gameplay, not only permanent loss.
-- Creatures should feel like inhabitants, not merely targets.
-- Peaceful gameplay should remain meaningful.
-- Multiplayer permissions must be validated by the server.
-- BerryLantie should not depend on default Luanti visuals for its identity.
+Contributions are welcome in Lua programming, models, textures, sounds,
+animation, documentation, testing, accessibility, translations, and profiling.
+Before implementing a major feature, compare it with `AGENTS.md` and open an
+issue or discussion so the design can be reviewed against the project's goals.
 
 ## Licensing
 
-BerryLantie is a **mixed-license open-source project**.
+BerryLantie is a mixed-license repository. The root [`LICENSE.txt`](LICENSE.txt)
+documents the inherited Minetest Game licensing and attribution requirements.
+Individual bundled mods and assets may have their own `LICENSE`, `LICENSE.txt`,
+`README`, or attribution files and retain their original licenses.
 
-### BerryLantie-original software
-
-Unless stated otherwise, source code created specifically for BerryLantie is
-licensed under the **MIT License**.
-
-```text
-SPDX-License-Identifier: MIT
-```
-
-See [`LICENSE`](LICENSE).
-
-### Open-source heritage
-
-BerryLantie may contain code, textures, sounds, or other material inherited
-from Minetest Game and other open-source projects. Those files remain under
-their original licenses:
-
-- inherited Minetest Game source code: **LGPL-2.1-or-later**;
-- inherited Minetest Game media: **CC-BY-SA-3.0**;
-- third-party components: the license stated by their respective authors.
-
-The root MIT License does not relicense inherited or third-party material.
-See [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) and the
-[`LICENSES`](LICENSES/) directory.
-
-> **BerryLantie grows from open-source roots while keeping every contributor's
-> work, license, and attribution visible.**
+In particular, do not assume that the root license relicenses every bundled
+third-party mod or media asset. Check the relevant mod directory before
+redistributing modified or extracted assets.

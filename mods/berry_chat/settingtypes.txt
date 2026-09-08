@@ -1,0 +1,11 @@
+# Radius (persegi) untuk menangkap chat ke riwayat
+berry_bubble_history_radius (History radius) int 100
+
+# Radius bubble chat terlihat (entity observers)
+berry_bubble_visible_radius (Bubble visible radius) int 48
+
+# Maksimal jumlah pesan dalam riwayat per player
+berry_bubble_history_limit (History limit) int 120
+
+# Sembunyikan chat HUD bawaan Luanti saat masuk
+berry_bubble_hide_builtin_chat (Hide builtin chat HUD) bool false

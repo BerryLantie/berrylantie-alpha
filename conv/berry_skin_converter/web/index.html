@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Berry Skin Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <div class="berry">◆</div>
+      <div>
+        <h1>Berry Skin Converter</h1>
+        <p>PNG Minecraft-style → OBJ statis + PNG untuk Luanti. Seluruh proses lokal.</p>
+      </div>
+    </header>
+
+    <label class="drop" id="dropZone">
+      <input id="skinFile" type="file" accept="image/png">
+      <strong>Pilih atau jatuhkan skin PNG</strong>
+      <span>64×64, 64×32, atau kelipatan HD</span>
+    </label>
+
+    <section class="grid">
+      <label>Nama output
+        <input id="outputName" type="text" value="berry_skin">
+      </label>
+      <label>Tipe lengan
+        <select id="modelType">
+          <option value="auto">Auto</option>
+          <option value="classic">Classic / Steve</option>
+          <option value="slim">Slim / Alex</option>
+        </select>
+      </label>
+      <label>Tinggi OBJ
+        <input id="heightUnits" type="number" min="1" step="0.5" value="18">
+      </label>
+      <label class="check"><input id="outerLayer" type="checkbox" checked> Sertakan layer luar</label>
+    </section>
+
+    <section class="preview-wrap">
+      <canvas id="preview" width="320" height="320"></canvas>
+      <div id="status">Belum ada skin.</div>
+    </section>
+
+    <div class="actions">
+      <button id="downloadObj" disabled>Unduh OBJ</button>
+      <button id="downloadPng" disabled>Unduh PNG</button>
+      <button id="downloadJson" disabled>Unduh Metadata</button>
+    </div>
+
+    <aside>OBJ tidak mendukung rig/animasi. Gunakan hasil sebagai preview, patung, mannequin, NPC statis, atau bahan untuk dirig di Blender.</aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+"use strict";
+
+const $ = id => document.getElementById(id);
+const state = { image: null, normalizedCanvas: null, scale: 1, legacy: false, detected: "classic", obj: "", metadata: null };
+
+function boxRects(u,v,w,h,d){return{
+  top:{x:u+d,y:v,w,h:d}, bottom:{x:u+d+w,y:v,w,h:d},
+  left:{x:u,y:v+d,w:d,h}, front:{x:u+d,y:v+d,w,h},
+  right:{x:u+d+w,y:v+d,w:d,h}, back:{x:u+2*d+w,y:v+d,w,h}
+};}
+
+function validateSize(w,h){if(w<64||w%64!==0)throw new Error(`Lebar harus 64 atau kelipatannya; diterima ${w}×${h}.`);const s=w/64;if(h!==64*s&&h!==32*s)throw new Error(`Rasio harus 64×64 atau 64×32; diterima ${w}×${h}.`);return{scale:s,legacy:h===32*s};}
+
+function mirrorFace(srcCtx,dstCtx,src,dst,s){const tmp=document.createElement("canvas");tmp.width=src.w*s;tmp.height=src.h*s;const t=tmp.getContext("2d");t.imageSmoothingEnabled=false;t.translate(tmp.width,0);t.scale(-1,1);t.drawImage(srcCtx.canvas,src.x*s,src.y*s,src.w*s,src.h*s,0,0,tmp.width,tmp.height);dstCtx.drawImage(tmp,dst.x*s,dst.y*s,dst.w*s,dst.h*s);}
+
+function normalizeImage(img){const {scale,legacy}=validateSize(img.naturalWidth,img.naturalHeight);const src=document.createElement("canvas");src.width=img.naturalWidth;src.height=img.naturalHeight;const sctx=src.getContext("2d");sctx.imageSmoothingEnabled=false;sctx.drawImage(img,0,0);
+  const out=document.createElement("canvas");out.width=64*scale;out.height=64*scale;const ctx=out.getContext("2d");ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,out.width,out.height);ctx.drawImage(src,0,0);
+  if(legacy){const rl=boxRects(0,16,4,12,4),ll=boxRects(16,48,4,12,4),ra=boxRects(40,16,4,12,4),la=boxRects(32,48,4,12,4);const map={left:"right",right:"left",front:"front",back:"back",top:"top",bottom:"bottom"};for(const [dstFace,srcFace] of Object.entries(map)){mirrorFace(sctx,ctx,rl[srcFace],ll[dstFace],scale);mirrorFace(sctx,ctx,ra[srcFace],la[dstFace],scale);}}
+  return{canvas:out,scale,legacy};
+}
+
+function detectModel(canvas,scale){const ctx=canvas.getContext("2d");const regs=[[54,20,56,32],[46,52,48,64]];let transparent=0,total=0;for(const [x1,y1,x2,y2] of regs){const data=ctx.getImageData(x1*scale,y1*scale,(x2-x1)*scale,(y2-y1)*scale).data;for(let i=3;i<data.length;i+=4){total++;if(data[i]<=8)transparent++;}}return transparent/total>=.95?"slim":"classic";}
+
+function fmt(n){if(Math.abs(n)<1e-10)n=0;let s=n.toFixed(8).replace(/0+$/g,"").replace(/\.$/,"");return s.includes(".")?s:s+".0";}
+
+class ObjBuilder{
+  constructor(tw,th){this.tw=tw;this.th=th;this.lines=["# Berry Skin Converter - Luanti static mesh","# One texture slot; assign PNG in Lua.","o berry_skin","s off"];this.v=0;this.vt=0;this.vn=0;this.tri=0;}
+  uv(x,y){return[x/this.tw,1-y/this.th];}
+  face(part,name,verts,r,n){this.lines.push(`# ${part}:${name}`);for(const p of verts)this.lines.push(`v ${fmt(p[0])} ${fmt(p[1])} ${fmt(p[2])}`);const vi=this.v+1;this.v+=4;const uvp=[[r.x,r.y],[r.x,r.y+r.h],[r.x+r.w,r.y+r.h],[r.x+r.w,r.y]];for(const p of uvp){const q=this.uv(...p);this.lines.push(`vt ${fmt(q[0])} ${fmt(q[1])}`);}const ti=this.vt+1;this.vt+=4;this.lines.push(`vn ${fmt(n[0])} ${fmt(n[1])} ${fmt(n[2])}`);const ni=++this.vn;this.lines.push(`f ${vi}/${ti}/${ni} ${vi+1}/${ti+1}/${ni} ${vi+2}/${ti+2}/${ni}`);this.lines.push(`f ${vi}/${ti}/${ni} ${vi+2}/${ti+2}/${ni} ${vi+3}/${ti+3}/${ni}`);this.tri+=2;}
+  box(p,pixelUnit,skinScale){const [cx,cy,cz]=p.c,[w,h,d]=p.size,e=p.expand||0;const hw=(w/2+e)*pixelUnit,hh=(h/2+e)*pixelUnit,hd=(d/2+e)*pixelUnit;const xmin=cx-hw,xmax=cx+hw,ymin=cy-hh,ymax=cy+hh,zmin=cz-hd,zmax=cz+hd;const fv={front:[[xmin,ymax,zmax],[xmin,ymin,zmax],[xmax,ymin,zmax],[xmax,ymax,zmax]],back:[[xmax,ymax,zmin],[xmax,ymin,zmin],[xmin,ymin,zmin],[xmin,ymax,zmin]],right:[[xmax,ymax,zmax],[xmax,ymin,zmax],[xmax,ymin,zmin],[xmax,ymax,zmin]],left:[[xmin,ymax,zmin],[xmin,ymin,zmin],[xmin,ymin,zmax],[xmin,ymax,zmax]],top:[[xmin,ymax,zmin],[xmin,ymax,zmax],[xmax,ymax,zmax],[xmax,ymax,zmin]],bottom:[[xmin,ymin,zmax],[xmin,ymin,zmin],[xmax,ymin,zmin],[xmax,ymin,zmax]]};const ns={front:[0,0,1],back:[0,0,-1],right:[1,0,0],left:[-1,0,0],top:[0,1,0],bottom:[0,-1,0]};const rs=boxRects(p.uv[0],p.uv[1],w,h,d);for(const f of ["right","left","top","bottom","front","back"]){const r=rs[f];this.face(p.name,f,fv[f],{x:r.x*skinScale,y:r.y*skinScale,w:r.w*skinScale,h:r.h*skinScale},ns[f]);}}
+  build(){this.lines.splice(3,0,`# triangles=${this.tri} vertices=${this.v}`);return this.lines.join("\n")+"\n";}
+}
+
+function buildObj(){if(!state.normalizedCanvas)return;const forced=$("modelType").value;const model=forced==="auto"?state.detected:forced;const arm=model==="slim"?3:4;const height=Number($("heightUnits").value);if(!Number.isFinite(height)||height<=0)throw new Error("Tinggi OBJ harus lebih dari nol.");const pu=height/32,c=(x,y,z=0)=>[x*pu,y*pu,z*pu];const parts=[{name:"head",c:c(0,28),size:[8,8,8],uv:[0,0]},{name:"body",c:c(0,18),size:[8,12,4],uv:[16,16]},{name:"right_arm",c:c(-4-arm/2,18),size:[arm,12,4],uv:[40,16]},{name:"left_arm",c:c(4+arm/2,18),size:[arm,12,4],uv:[32,48]},{name:"right_leg",c:c(-2,6),size:[4,12,4],uv:[0,16]},{name:"left_leg",c:c(2,6),size:[4,12,4],uv:[16,48]}];if($("outerLayer").checked)parts.push({name:"head_outer",c:c(0,28),size:[8,8,8],uv:[32,0],expand:.5},{name:"body_outer",c:c(0,18),size:[8,12,4],uv:[16,32],expand:.25},{name:"right_arm_outer",c:c(-4-arm/2,18),size:[arm,12,4],uv:[40,32],expand:.25},{name:"left_arm_outer",c:c(4+arm/2,18),size:[arm,12,4],uv:[48,48],expand:.25},{name:"right_leg_outer",c:c(-2,6),size:[4,12,4],uv:[0,32],expand:.25},{name:"left_leg_outer",c:c(2,6),size:[4,12,4],uv:[0,48],expand:.25});const b=new ObjBuilder(state.normalizedCanvas.width,state.normalizedCanvas.height);for(const p of parts)b.box(p,pu,state.scale);state.obj=b.build();state.metadata={format:"BerryLuantiSkinOBJ",version:1,source_was_legacy:state.legacy,texture_size:[state.normalizedCanvas.width,state.normalizedCanvas.height],skin_scale:state.scale,model_type:model,auto_detected_model_type:state.detected,outer_layer:$("outerLayer").checked,entity_height_obj_units:height,luanti_height_nodes:height/10,triangles:b.tri,vertices:b.v,notes:["Luanti OBJ tidak memakai MTL; PNG dipasang melalui textures di Lua.","OBJ statis tanpa skeleton/animasi."]};$("status").textContent=`Ukuran: ${state.normalizedCanvas.width}×${state.normalizedCanvas.height}\nFormat: ${state.legacy?"legacy → modern":"modern"}\nModel: ${model} (deteksi: ${state.detected})\nMesh: ${b.tri} triangle / ${b.v} vertex\nTinggi Luanti: ${(height/10).toFixed(2)} node`;for(const id of ["downloadObj","downloadPng","downloadJson"])$(id).disabled=false;}
+
+function redraw(){if(!state.normalizedCanvas)return;const canvas=$("preview"),ctx=canvas.getContext("2d");ctx.clearRect(0,0,canvas.width,canvas.height);ctx.imageSmoothingEnabled=false;const pad=24,scale=Math.min((canvas.width-pad*2)/state.normalizedCanvas.width,(canvas.height-pad*2)/state.normalizedCanvas.height);const w=state.normalizedCanvas.width*scale,h=state.normalizedCanvas.height*scale;ctx.drawImage(state.normalizedCanvas,(canvas.width-w)/2,(canvas.height-h)/2,w,h);buildObj();}
+
+function safeName(){return($("outputName").value||"berry_skin").replace(/[^a-zA-Z0-9_-]+/g,"_").replace(/^_+|_+$/g,"")||"berry_skin";}
+function downloadBlob(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+
+async function loadFile(file){if(!file)return;if(file.type!=="image/png"&&!file.name.toLowerCase().endsWith(".png"))throw new Error("File harus PNG.");const url=URL.createObjectURL(file);try{const img=new Image();await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(new Error("PNG tidak dapat dibaca."));img.src=url;});const n=normalizeImage(img);state.image=img;state.normalizedCanvas=n.canvas;state.scale=n.scale;state.legacy=n.legacy;state.detected=detectModel(n.canvas,n.scale);if($("outputName").value==="berry_skin")$("outputName").value=file.name.replace(/\.png$/i,"");redraw();}finally{URL.revokeObjectURL(url);}}
+
+$("skinFile").addEventListener("change",e=>loadFile(e.target.files[0]).catch(err=>$("status").textContent=`Error: ${err.message}`));for(const id of ["modelType","heightUnits","outerLayer","outputName"])$(id).addEventListener("input",()=>{try{redraw();}catch(err){$("status").textContent=`Error: ${err.message}`;}});
+const dz=$("dropZone");for(const ev of ["dragenter","dragover"]){dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add("drag");});}for(const ev of ["dragleave","drop"]){dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove("drag");});}dz.addEventListener("drop",e=>loadFile(e.dataTransfer.files[0]).catch(err=>$("status").textContent=`Error: ${err.message}`));
+$("downloadObj").onclick=()=>downloadBlob(new Blob([state.obj],{type:"text/plain"}),safeName()+".obj");$("downloadJson").onclick=()=>downloadBlob(new Blob([JSON.stringify(state.metadata,null,2)+"\n"],{type:"application/json"}),safeName()+".json");$("downloadPng").onclick=()=>state.normalizedCanvas.toBlob(blob=>downloadBlob(blob,safeName()+".png"),"image/png");

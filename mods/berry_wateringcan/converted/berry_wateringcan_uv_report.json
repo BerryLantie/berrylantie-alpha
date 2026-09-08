@@ -1,0 +1,29 @@
+{
+  "source_zip": "VanillaWateringCans.zip",
+  "source_model": "assets/minecraft/models/item/3d_watering_can.json",
+  "elements": 15,
+  "minecraft_faces": 56,
+  "obj_vertices": 224,
+  "obj_uvs": 224,
+  "obj_triangles": 112,
+  "scale": "Minecraft 16 units = Luanti 10 mesh units = 1 node",
+  "textures": [
+    "berry_wateringcan_empty.png",
+    "berry_wateringcan_full.png",
+    "berry_wateringcan_copper_empty.png",
+    "berry_wateringcan_copper_full.png",
+    "berry_wateringcan_gold_empty.png",
+    "berry_wateringcan_gold_full.png",
+    "berry_wateringcan_diamond_empty.png",
+    "berry_wateringcan_diamond_full.png",
+    "berry_wateringcan_netherite_empty.png",
+    "berry_wateringcan_netherite_full.png"
+  ],
+  "notes": [
+    "OBJ is triangulated.",
+    "UV values are normalized from Minecraft 0..16 to OBJ 0..1.",
+    "OBJ V coordinate is flipped for standard OBJ texture origin.",
+    "Element rotations from Minecraft JSON are applied before scaling.",
+    "Same mesh can use empty/full/material textures because UV layout is shared."
+  ]
+}

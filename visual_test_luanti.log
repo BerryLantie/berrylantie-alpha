@@ -1,0 +1,794 @@
+
+
+-------------
+  Separator
+-------------
+
+2026-09-08 16:01:19: [Main]: Using world specified by --worldname on the command line
+2026-09-08 16:01:19: WARNING[Main]: /!\ You are using the old mod storage files backend. This backend is deprecated and may be removed in a future release /!\
+2026-09-08 16:01:19: WARNING[Main]: Switching to SQLite3 is advised, please read https://docs.luanti.org/for-server-hosts/database-backends.
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "beds"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\beds
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\beds
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "binoculars"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\binoculars
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\binoculars
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "boats"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\boats
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\boats
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "bones"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\bones
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\bones
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "bucket"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\bucket
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\bucket
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "butterflies"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\butterflies
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\butterflies
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "carts"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\carts
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\carts
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "creative"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\creative
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\creative
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "default"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\default
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\default
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "doors"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\doors
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\doors
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "dungeon_loot"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\dungeon_loot
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\dungeon_loot
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "dye"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\dye
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\dye
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "env_sounds"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\env_sounds
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\env_sounds
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "farming"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\farming
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\farming
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "fire"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\fire
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\fire
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "fireflies"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\fireflies
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\fireflies
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "flowers"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\flowers
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\flowers
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "game_commands"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\game_commands
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\game_commands
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "give_initial_stuff"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\give_initial_stuff
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\give_initial_stuff
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "keys"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\keys
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\keys
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "map"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\map
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\map
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "mtg_craftguide"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\mtg_craftguide
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\mtg_craftguide
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "player_api"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\player_api
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\player_api
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "screwdriver"
+2026-09-08 16:01:20: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\screwdriver
+2026-09-08 16:01:20: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\screwdriver
+2026-09-08 16:01:20: WARNING[Main]: Mod name conflict detected: "sethome"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\sethome
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\sethome
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "sfinv"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\sfinv
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\sfinv
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "spawn"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\spawn
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\spawn
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "stairs"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\stairs
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\stairs
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "tnt"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\tnt
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tnt
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "vessels"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\vessels
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\vessels
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "walls"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\walls
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\walls
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "weather"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\weather
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\weather
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "wool"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\wool
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\wool
+2026-09-08 16:01:21: WARNING[Main]: Mod name conflict detected: "xpanes"
+2026-09-08 16:01:21: WARNING[Main]: Will not load: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\minetest_game\xpanes
+2026-09-08 16:01:21: WARNING[Main]: Overridden by: C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\xpanes
+2026-09-08 16:01:21: ACTION[Main]: [tune_jit] Applied increased JIT compiler optimization parameters
+2026-09-08 16:01:21: WARNING[Main]: Mod armor_monoid at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\armor_monoid:
+2026-09-08 16:01:21: WARNING[Main]: 	description.txt is deprecated, please use mod[pack].conf instead.
+2026-09-08 16:01:21: WARNING[Main]: 	depends.txt is deprecated, please use mod.conf instead.
+2026-09-08 16:01:21: ACTION[Main]: [Berry] Berry Core initialized
+2026-09-08 16:01:21: WARNING[Main]: Mod music_api at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\music_modpack\music_api:
+2026-09-08 16:01:21: WARNING[Main]: 	description.txt is deprecated, please use mod[pack].conf instead.
+2026-09-08 16:01:21: WARNING[Main]: 	depends.txt is deprecated, please use mod.conf instead.
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'taiga_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'taiga_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'taiga_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'taiga_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'tundra_highland_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'tundra_highland_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'tundra_highland_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'tundra_highland_shore'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'cold_desert'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'cold_desert'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'snowy_grassland'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_swamp'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_swamp'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_swamp'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'snowy_grassland'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'snowy_grassland'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'cold_desert'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'coniferous_forest_dunes'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'grassland_dunes'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'tundra_beach'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'desert_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'savanna_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'taiga_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'snowy_grassland_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'grassland_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'coniferous_forest_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'deciduous_forest_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'sandstone_desert_ocean'
+2026-09-08 16:01:21: WARNING[Main]: get_biome_list: failed to get biome 'cold_desert_ocean'
+2026-09-08 16:01:22: ACTION[Main]: [berry_quest] Registered quest: tutorial_meet_guide
+2026-09-08 16:01:22: ACTION[Main]: [berry_quest] Registered quest: tutorial_gather_wood
+2026-09-08 16:01:22: ACTION[Main]: [berry_quest] Registered quest: tutorial_craft_workbench
+2026-09-08 16:01:23: ACTION[Main]: [berry_quest] Registered quest: tutorial_craft_scaffolding
+2026-09-08 16:01:23: ACTION[Main]: [berry_quest] Registered quest: tutorial_place_scaffolding
+2026-09-08 16:01:23: ACTION[Main]: [berry_quest] Registered quest: tutorial_repair_bridge
+2026-09-08 16:01:23: ACTION[Main]: [berry_quest] Registered quest: tutorial_move_crate
+2026-09-08 16:01:23: ACTION[Main]: [berry_quest] Registered quest: tutorial_interact_crate
+2026-09-08 16:01:23: ACTION[Main]: [berry_quest] Registered quest: tutorial_deliver_notice
+2026-09-08 16:01:23: ACTION[Main]: [berry_quest] Registered quest: tutorial_first_reward
+2026-09-08 16:01:23: ACTION[Main]: [berry_cortex] safe semantic cortex loaded
+2026-09-08 16:01:23: ACTION[Main]: [berry_archana_living] complete v0.4 loaded
+2026-09-08 16:01:23: ACTION[Main]: [berry_bubble_chat] local bubble chat interceptor installed
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_swamp'
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_swamp'
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_swamp'
+2026-09-08 16:01:23: WARNING[Main]: Mod lootchests at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\lootchests_modpack\lootchests:
+2026-09-08 16:01:23: WARNING[Main]: 	description.txt is deprecated, please use mod[pack].conf instead.
+2026-09-08 16:01:23: WARNING[Main]: 	depends.txt is deprecated, please use mod.conf instead.
+2026-09-08 16:01:23: WARNING[Main]: Undeclared global variable "mod_bonemeal" accessed at ...Minetest\games\berrylantie\mods\biomes\prairie/nodes.lua:116
+2026-09-08 16:01:23: WARNING[Main]: 3d_armor_ui: Mod loaded but unused.
+2026-09-08 16:01:23: WARNING[Main]: 3d_armor_ip: Mod loaded but unused.
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:mushroom_amanita_green @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:mushroom_cantharellus @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:mushroom_gyromitra @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:mushroom_macrolepiota @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:mushroom_galerina @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:mushroom_boletus @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:campanula_blue @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:trifolium_red @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:trifolium_white @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:centaurea @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:anagallis_yellow @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:iris @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:leucanthemum_white @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:leontopodium_white @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:papaver_red @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:plantago @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:antirrhinum @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:drosera @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:digitalis_blue @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:digitalis_yellow @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: herbs registers herbs:achillea_white @signs_bot.
+2026-09-08 16:01:23: ACTION[Main]: [Mod] herbs V 1.2 loaded.
+2026-09-08 16:01:24: WARNING[Main]: get_biome_list: failed to get biome 'frost_floatland'
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "node" accessed at ...ming\Minetest\games\berrylantie\mods\ethereal/schems.lua:348
+2026-09-08 16:01:24: WARNING[Main]: get_biome_list: failed to get biome 'mesa_redwood'
+2026-09-08 16:01:24: WARNING[Main]: get_biome_list: failed to get biome 'frost_floatland'
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "node" accessed at ...aming\Minetest\games\berrylantie\mods\ethereal/decor.lua:221
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "seed" accessed at ...aming\Minetest\games\berrylantie\mods\ethereal/decor.lua:436
+2026-09-08 16:01:24: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:24: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:24: WARNING[Main]: get_biome_list: failed to get biome 'alderswamp'
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...Minetest\games\berrylantie\mods\naturalbiomes/alpine.lua:482
+2026-09-08 16:01:24: WARNING[Main]: get_biome_list: failed to get biome 'alpine'
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...inetest\games\berrylantie\mods\naturalbiomes/outback.lua:411
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...t\games\berrylantie\mods\naturalbiomes/mediterranean.lua:509
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...netest\games\berrylantie\mods\naturalbiomes/bushland.lua:606
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...netest\games\berrylantie\mods\naturalbiomes/bushland.lua:625
+2026-09-08 16:01:24: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...netest\games\berrylantie\mods\naturalbiomes/bushland.lua:737
+2026-09-08 16:01:25: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...netest\games\berrylantie\mods\naturalbiomes/bushland.lua:757
+2026-09-08 16:01:25: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...netest\games\berrylantie\mods\naturalbiomes/bushland.lua:868
+2026-09-08 16:01:25: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...netest\games\berrylantie\mods\naturalbiomes/bushland.lua:888
+2026-09-08 16:01:25: WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...netest\games\berrylantie\mods\naturalbiomes/bushland.lua:970
+2026-09-08 16:01:25: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:25: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness_coral_forest'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness_crystal_forest'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness:cursed_lands_swamp'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness:cursed_lands_swamp'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness:cursed_lands_swamp'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness:cursed_lands_swamp'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness:cursed_lands_swamp'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness:cursed_lands_swamp'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness:cursed_lands_under'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness_cursed_lands'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness_cursed_lands'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness_cursed_lands'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome 'everness_cursed_lands'
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:stair_bamboo_wood
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:stair_inner_bamboo_wood
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:stair_outer_bamboo_wood
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:slab_bamboo_wood
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:stair_willow_wood
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:stair_inner_willow_wood
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:stair_outer_willow_wood
+2026-09-08 16:01:26: WARNING[Main]: Overwriting stairs node: stairs:slab_willow_wood
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:algae_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:dark_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:grass_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ice_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:lava_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:mineral_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ocean_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:26: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:poison_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:27: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:savanna_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\livingslimes/functions.lua:36)
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome 'default:cold_desert'
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome 'default:cold_desert_ocean'
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome 'junglee_shore'
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome 'junglee_shore'
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome 'junglee_shore'
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome 'junglee_shore'
+2026-09-08 16:01:27: ACTION[Main]: [MOD] Animalia [0.6] loaded
+2026-09-08 16:01:27: WARNING[Main]: Undeclared global variable "grow_new_japanese_tree_2" accessed at ...ames\berrylantie\mods\biomes\japaneseforest/bonemeal.lua:3
+2026-09-08 16:01:27: WARNING[Main]: Node 'light_source' value exceeds maximum, limiting it: nightshade:nightshade_glowin_leaves_1
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:27: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:29: WARNING[Main]: Overwriting stairs node: stairs:stair_quartz_block
+2026-09-08 16:01:29: WARNING[Main]: Overwriting stairs node: stairs:stair_inner_quartz_block
+2026-09-08 16:01:29: WARNING[Main]: Overwriting stairs node: stairs:stair_outer_quartz_block
+2026-09-08 16:01:29: WARNING[Main]: Overwriting stairs node: stairs:slab_quartz_block
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Alchemy Lab
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Bare Ceiling
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Bare Floor
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Bare Walls
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Chandelier
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Forge
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Garden
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Jail
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Library
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Liquid Pool
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Storeroom
+2026-09-08 16:01:30: ACTION[Main]: [dungeonsplus] registered feature Wall Torches
+2026-09-08 16:01:30: WARNING[Main]: Mod caverealms at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms:
+2026-09-08 16:01:30: WARNING[Main]: 	description.txt is deprecated, please use mod[pack].conf instead.
+2026-09-08 16:01:30: WARNING[Main]: 	depends.txt is deprecated, please use mod.conf instead.
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:6)
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_emerald: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:20)
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_mese: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:34)
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_ruby: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:48)
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_amethyst: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:62)
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:thin_ice: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:120)
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:salt_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:134)
+2026-09-08 16:01:30: WARNING[Main]: Field "use_texture_alpha" on node caverealms:stone_with_salt: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\caverealms/nodes.lua:290)
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: Undeclared global variable "seed" accessed at ...ng\Minetest\games\berrylantie\mods\caverealms/biomes.lua:250
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: Undeclared global variable "seed" accessed at ...ng\Minetest\games\berrylantie\mods\caverealms/biomes.lua:464
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:30: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:31: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:31: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:31: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:31: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:33: WARNING[Main]: Node telemosaic:beacon had greater light_source than 14, it was reduced.
+2026-09-08 16:01:33: WARNING[Main]: Node telemosaic:beacon_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon_err had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon_err_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon_err had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon_err_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: Node telemosaic:beacon_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:alderswamp_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'quicksand_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'mushroom_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'mushroom_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'dorwinion_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'dorwinion_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'grassland_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'grassland_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'marsh_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'marsh_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'everness:bamboo_forest_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'everness:bamboo_forest_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'jumble_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'jumble_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:alderswamp_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'plains_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'plains_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'swamp_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'desert_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'desert_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'fiery_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'japaneseforest_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'fiery_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:outback_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:heath_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:outback_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:heath_below_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'grassytwo_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'nightshade_shore_shore'
+2026-09-08 16:01:34: WARNING[Main]: get_biome_list: failed to get biome 'sandstone_desert_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'nightshade_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'deciduous_forest_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'savanna_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'savanna_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'prairie_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'bamboo_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'prairie_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:bushland_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:bushland_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'bamboo_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:mediterranean_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:mediterranean_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'sandstone_desert_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grassytwo_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'japaneseforest_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'swamp_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'deciduous_forest_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'mesa_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'mesa_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'everness:mineral_waters_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'everness:mineral_waters_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'livingjungle:jungle_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'livingjungle:jungle_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grove_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grove_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:alderswamp_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'quicksand_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'mushroom_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'mushroom_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'dorwinion_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'dorwinion_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grassland_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grassland_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'marsh_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'marsh_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'everness:bamboo_forest_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'everness:bamboo_forest_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'jumble_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'jumble_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:alderswamp_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'plains_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'plains_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'swamp_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'desert_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'desert_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'fiery_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'japaneseforest_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'fiery_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:outback_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:heath_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:outback_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:heath_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grassytwo_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'nightshade_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'sandstone_desert_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'nightshade_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'deciduous_forest_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'savanna_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'savanna_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'prairie_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'bamboo_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'prairie_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:bushland_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:bushland_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'bamboo_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:mediterranean_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'naturalbiomes:mediterranean_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'sandstone_desert_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grassytwo_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'japaneseforest_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'swamp_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'deciduous_forest_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'mesa_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'mesa_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'everness:mineral_waters_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'everness:mineral_waters_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'livingjungle:jungle_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'livingjungle:jungle_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grove_shore_shore'
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome 'grove_below_shore'
+2026-09-08 16:01:35: WARNING[Main]: [beds] player_monoids is too old, thus not supported.
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node cloudcraft:cloud: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/nodes.lua:106)
+2026-09-08 16:01:35: WARNING[Main]: Mod lootchests_default at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\lootchests_modpack\lootchests_default:
+2026-09-08 16:01:35: WARNING[Main]: 	description.txt is deprecated, please use mod[pack].conf instead.
+2026-09-08 16:01:35: WARNING[Main]: 	depends.txt is deprecated, please use mod.conf instead.
+2026-09-08 16:01:35: WARNING[Main]: Node telemosaic:beacon_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:35: WARNING[Main]: Node telemosaic:beacon_err_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:35: WARNING[Main]: Node telemosaic:beacon_err had greater light_source than 14, it was reduced.
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node cloudcraft:cloud: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node caverealms:stone_with_salt: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node caverealms:salt_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_amethyst: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:savanna_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_emerald: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_mese: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_ruby: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:dark_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:grass_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:lava_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ice_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:mineral_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ocean_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:poison_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:algae_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\tt\init.lua:44)
+2026-09-08 16:01:35: WARNING[Main]: Node telemosaic:beacon had greater light_source than 14, it was reduced.
+2026-09-08 16:01:35: ACTION[Main]: [berry_controls] Applied long_dig_short_place to Berry items
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:35: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome 'rainforest_swamp'
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome 'icesheet'
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome 'snowy_grassland'
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome 'icesheet_ocean'
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: get_biome_list: failed to get biome ''
+2026-09-08 16:01:39: WARNING[Main]: Node telemosaic:beacon_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:39: WARNING[Main]: Node telemosaic:beacon_err_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:39: WARNING[Main]: Node telemosaic:beacon_err had greater light_source than 14, it was reduced.
+2026-09-08 16:01:39: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:savanna_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:39: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:39: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_emerald: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:39: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_mese: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_ruby: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node caverealms:stone_with_salt: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node caverealms:salt_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node caverealms:thin_ice: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_amethyst: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:lava_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:dark_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:grass_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ice_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:mineral_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ocean_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:poison_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:algae_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\everness/tools.lua:278)
+2026-09-08 16:01:40: WARNING[Main]: Node telemosaic:beacon had greater light_source than 14, it was reduced.
+2026-09-08 16:01:46: WARNING[Main]: Node telemosaic:beacon_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:46: WARNING[Main]: Node telemosaic:beacon_err_protected had greater light_source than 14, it was reduced.
+2026-09-08 16:01:46: WARNING[Main]: Node telemosaic:beacon_err had greater light_source than 14, it was reduced.
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:savanna_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_emerald: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_mese: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_ruby: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:stone_with_salt: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:salt_crystal: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:thin_ice: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node caverealms:glow_amethyst: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:lava_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:dark_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:grass_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ice_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:mineral_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:ocean_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:poison_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Field "use_texture_alpha" on node livingslimes:algae_slime_block: Boolean values are deprecated; use the new choices instead. (at C:\Users\Administrator\AppData\Roaming\Minetest\games\berrylantie\mods\cloudcraft/src/tools.lua:192)
+2026-09-08 16:01:47: WARNING[Main]: Node telemosaic:beacon had greater light_source than 14, it was reduced.
+2026-09-08 16:01:48: WARNING[Main]: Server: ignoring file as it has disallowed characters: "_Read Me.txt"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "marinara_sea worm.png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "marinara_sea worm2.png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "marinara_sea worm3.png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_bread (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_1 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_2 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_3 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_4 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_5 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_6 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_7 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_8 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_seed (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_cotton_wild (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_desert_sand_soil (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_desert_sand_soil_wet (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_desert_sand_soil_wet_side (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_flour (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_soil (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_soil_wet (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_soil_wet_side (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_straw (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_string (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_tool_bronzehoe (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_tool_diamondhoe (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_tool_mesehoe (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_tool_steelhoe (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_tool_stonehoe (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_tool_woodhoe (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_1 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_2 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_3 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_4 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_5 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_6 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_7 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_8 (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming_wheat_seed (2).png"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.de (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.eo (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.es (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.fr (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.hu (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.it (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.pt (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.ru (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.zh_CN (2).tr"
+2026-09-08 16:01:50: WARNING[Main]: Server: ignoring file as it has disallowed characters: "farming.zh_TW (2).tr"
+2026-09-08 16:01:51: ACTION[Main]: World at [C:\Users\Administrator\AppData\Roaming\Minetest\worlds\berry_visual_test]
+2026-09-08 16:01:51: ACTION[Main]: Server for gameid="berrylantie" listening on [::]:30000.
+2026-09-08 16:01:51: ACTION[Server]: Announcing start to https://servers.luanti.org
+2026-09-08 16:01:53: ERROR[CurlFetch]: HTTPFetch for https://servers.luanti.org/announce returned response code 409
+2026-09-08 16:01:53: ERROR[CurlFetch]: Response body:
+2026-09-08 16:01:53: ERROR[CurlFetch]: Request has been filed, but the previous one encountered an error:
+2026-09-08 16:01:53: ERROR[CurlFetch]: Server 180.243.1.24 port 30000 did not respond to ping
+2026-09-08 16:06:53: ERROR[CurlFetch]: HTTPFetch for https://servers.luanti.org/announce returned response code 409
+2026-09-08 16:06:53: ERROR[CurlFetch]: Response body:
+2026-09-08 16:06:53: ERROR[CurlFetch]: Request has been filed, but the previous one encountered an error:
+2026-09-08 16:06:53: ERROR[CurlFetch]: Server 180.243.1.24 port 30000 did not respond to ping
